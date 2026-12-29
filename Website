@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>beJESUS. — Light in. Light out. Christ first.</title>
+  <meta name="description" content="beJESUS. is a movement for Christians who refuse to settle for knowing Christianity without knowing Christ. Founder: Elliot Askins. Light in. Light out. Christ first." />
+
+  <!-- Google Font: Inter Tight (400, 600, 700, 800, 900) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =====================================================================
+       beJESUS. — STRICT BRAND IDENTITY
+       Colors: PURE #000000 (Black) & PURE #FFFFFF (White) ONLY.
+       Zero gray. Zero gradients. Zero drop shadows.
+       Corners: Strictly sharp architectural 0px border-radius everywhere.
+       ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+    }
+
+    html, body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.5;
+    }
+
+    ::selection {
+      background-color: #FFFFFF;
+      color: #000000;
+    }
+
+    .surface-white ::selection {
+      background-color: #000000;
+      color: #FFFFFF;
+    }
+
+    /* Wordmark: lowercase "be" + uppercase "JESUS" + bold period "." */
+    .wordmark {
+      display: inline-flex;
+      align-items: baseline;
+      text-decoration: none;
+      color: inherit;
+      line-height: 0.92;
+      background: transparent;
+      border: none;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .wm-be {
+      font-weight: 700;
+      letter-spacing: -0.04em;
+    }
+    .wm-jesus {
+      font-weight: 900;
+      letter-spacing: -0.055em;
+    }
+    .wm-period {
+      font-weight: 900;
+    }
+
+    /* Containers & Surfaces */
+    .container {
+      width: 100%;
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 48px;
+      }
+    }
+
+    .surface-black {
+      background-color: #000000;
+      color: #FFFFFF;
+    }
+    .surface-white {
+      background-color: #FFFFFF;
+      color: #000000;
+    }
+
+    .section-pad {
+      padding: 72px 0;
+    }
+    @media (min-width: 768px) {
+      .section-pad {
+        padding: 104px 0;
+      }
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      margin-bottom: 18px;
+    }
+
+    /* Sharp Architectural Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 28px;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid currentColor;
+      background: transparent;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+    .btn-white-solid {
+      background-color: #FFFFFF;
+      color: #000000;
+      border-color: #FFFFFF;
+    }
+    .btn-white-solid:hover {
+      background-color: #000000;
+      color: #FFFFFF;
+    }
+    .btn-white-outline {
+      background-color: #000000;
+      color: #FFFFFF;
+      border-color: #FFFFFF;
+    }
+    .btn-white-outline:hover {
+      background-color: #FFFFFF;
+      color: #000000;
+    }
+    .btn-black-solid {
+      background-color: #000000;
+      color: #FFFFFF;
+      border-color: #000000;
+    }
+    .btn-black-solid:hover {
+      background-color: #FFFFFF;
+      color: #000000;
+    }
+    .btn-black-outline {
+      background-color: #FFFFFF;
+      color: #000000;
+      border-color: #000000;
+    }
+    .btn-black-outline:hover {
+      background-color: #000000;
+      color: #FFFFFF;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+
+    /* =====================================================================
+       STICKY TOP NAVIGATION BAR
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: #000000;
+      color: #FFFFFF;
+      border-bottom: 1px solid #FFFFFF;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+    .header-wordmark {
+      font-size: 1.55rem;
+    }
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 6px;
+    }
+    @media (min-width: 768px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
+    .nav-link {
+      background-color: #000000;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 9px 14px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+    .nav-link:hover {
+      border-bottom-color: #FFFFFF;
+    }
+    .nav-link.active {
+      background-color: #FFFFFF;
+      color: #000000;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #000000;
+      color: #FFFFFF;
+      border: 1px solid #FFFFFF;
+      padding: 8px 14px;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+    }
+    @media (min-width: 768px) {
+      .menu-toggle {
+        display: none;
+      }
+    }
+
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      background-color: #000000;
+      border-top: 1px solid #FFFFFF;
+    }
+    .mobile-nav.is-open {
+      display: flex;
+    }
+    .mobile-nav-link {
+      background-color: #000000;
+      color: #FFFFFF;
+      text-decoration: none;
+      text-align: left;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 18px 24px;
+      border: none;
+      border-bottom: 1px solid #FFFFFF;
+      cursor: pointer;
+    }
+    .mobile-nav-link:last-child {
+      border-bottom: none;
+    }
+    .mobile-nav-link.active,
+    .mobile-nav-link:hover {
+      background-color: #FFFFFF;
+      color: #000000;
+    }
+
+    /* =====================================================================
+       PAGE SWITCHING (Guaranteed iframe-safe navigation)
+       ===================================================================== */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .page {
+      display: none;
+      flex: 1;
+    }
+    .page.active {
+      display: block;
+    }
+
+    /* =====================================================================
+       1. HOME PAGE
+       ===================================================================== */
+    .home-hero {
+      padding: 84px 0 80px;
+      border-bottom: 1px solid #FFFFFF;
+    }
+    @media (min-width: 768px) {
+      .home-hero {
+        padding: 112px 0 104px;
+      }
+    }
+    .home-wordmark {
+      font-size: clamp(3.6rem, 13vw, 9rem);
+      margin-bottom: 36px;
+      display: inline-flex;
+      cursor: default;
+    }
+    .hero-quote-box {
+      border-left: 3px solid #FFFFFF;
+      padding-left: 24px;
+      margin-bottom: 28px;
+      max-width: 860px;
+    }
+    .hero-quote {
+      font-size: clamp(1.5rem, 3.6vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 10px;
+    }
+    .hero-quote-attr {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+    .home-subline {
+      font-size: 0.88rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 40px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    /* Quick Links Grid (Inverted White Band) */
+    .quick-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid #000000;
+      border-left: 1px solid #000000;
+    }
+    @media (min-width: 768px) {
+      .quick-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (min-width: 1080px) {
+      .quick-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+    .quick-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 44px;
+      padding: 36px 28px;
+      text-decoration: none;
+      text-align: left;
+      background-color: #FFFFFF;
+      color: #000000;
+      border: none;
+      border-right: 1px solid #000000;
+      border-bottom: 1px solid #000000;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+    .quick-card:hover {
+      background-color: #000000;
+      color: #FFFFFF;
+    }
+    .quick-num {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+    .quick-title {
+      font-size: 1.45rem;
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    .quick-desc {
+      font-size: 0.94rem;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+    .quick-arrow {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    /* Featured Short Callout Band */
+    .featured-short {
+      border-top: 1px solid #FFFFFF;
+    }
+    .short-layout {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      border: 1px solid #FFFFFF;
+      padding: 36px 28px;
+    }
+    @media (min-width: 820px) {
+      .short-layout {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 48px 44px;
+      }
+    }
+    .short-title {
+      font-size: clamp(1.35rem, 2.8vw, 2.1rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      max-width: 680px;
+      margin-top: 8px;
+    }
+
+    /* =====================================================================
+       2. ABOUT PAGE
+       ===================================================================== */
+    .page-hero-title {
+      font-size: clamp(2.3rem, 5.6vw, 4.8rem);
+      font-weight: 900;
+      line-height: 0.98;
+      letter-spacing: -0.045em;
+      max-width: 980px;
+    }
+    .manifesto-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+    @media (min-width: 820px) {
+      .manifesto-grid {
+        grid-template-columns: 5fr 7fr;
+        gap: 64px;
+      }
+    }
+    .manifesto-lead {
+      font-size: clamp(1.5rem, 2.8vw, 2.35rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+    .manifesto-body {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      font-size: 1.08rem;
+      line-height: 1.6;
+      border-left: 1px solid #FFFFFF;
+      padding-left: 28px;
+    }
+    @media (max-width: 819px) {
+      .manifesto-body {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid #FFFFFF;
+        padding-top: 24px;
+      }
+    }
+    .cycle-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid #000000;
+      border-left: 1px solid #000000;
+    }
+    @media (min-width: 820px) {
+      .cycle-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .cycle-card {
+      padding: 40px 32px;
+      border-right: 1px solid #000000;
+      border-bottom: 1px solid #000000;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .cycle-num {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+    }
+    .cycle-title {
+      font-size: 1.7rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.03em;
+      margin-bottom: 10px;
+    }
+    .principles-list {
+      border-top: 1px solid #FFFFFF;
+    }
+    .principle-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 26px 0;
+      border-bottom: 1px solid #FFFFFF;
+    }
+    @media (min-width: 768px) {
+      .principle-row {
+        grid-template-columns: 4fr 8fr;
+        align-items: baseline;
+      }
+    }
+    .principle-key {
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    .principle-val {
+      font-size: clamp(1.15rem, 2vw, 1.5rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    /* =====================================================================
+       3. FOUNDER PAGE
+       ===================================================================== */
+    .founder-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+    }
+    @media (min-width: 860px) {
+      .founder-grid {
+        grid-template-columns: 5fr 7fr;
+        gap: 72px;
+        align-items: start;
+      }
+    }
+    .founder-name {
+      font-size: clamp(2.8rem, 6vw, 4.8rem);
+      font-weight: 900;
+      line-height: 0.96;
+      letter-spacing: -0.045em;
+      margin-bottom: 18px;
+    }
+    .founder-role {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 6px 12px;
+      border: 1px solid #000000;
+    }
+    .founder-bio {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      font-size: 1.1rem;
+      line-height: 1.62;
+      border-left: 1px solid #000000;
+      padding-left: 32px;
+    }
+    @media (max-width: 859px) {
+      .founder-bio {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid #000000;
+        padding-top: 28px;
+      }
+    }
+    .founder-cta-band {
+      border-top: 1px solid #FFFFFF;
+    }
+    .founder-quote {
+      font-size: clamp(1.55rem, 3.5vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.03em;
+      max-width: 940px;
+      margin-bottom: 36px;
+    }
+
+    /* =====================================================================
+       4. DAILY PROMPT PAGE (ADAPTIVE CLIENT-SIDE COACH)
+       ===================================================================== */
+    .daily-wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .daily-header {
+      margin-bottom: 32px;
+    }
+    .daily-title {
+      font-size: clamp(2rem, 4.5vw, 3.3rem);
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1.02;
+      margin-bottom: 10px;
+    }
+    .filter-bar {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid #FFFFFF;
+      border-left: 1px solid #FFFFFF;
+      margin-bottom: 18px;
+    }
+    @media (min-width: 600px) {
+      .filter-bar {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+    .filter-btn {
+      background-color: #000000;
+      color: #FFFFFF;
+      border: none;
+      border-right: 1px solid #FFFFFF;
+      border-bottom: 1px solid #FFFFFF;
+      padding: 13px 10px;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background-color: #FFFFFF;
+      color: #000000;
+    }
+    .ai-form {
+      border: 1px solid #FFFFFF;
+      margin-bottom: 18px;
+    }
+    .ai-row {
+      display: flex;
+      align-items: stretch;
+    }
+    .ai-input {
+      flex: 1;
+      background-color: #000000;
+      color: #FFFFFF;
+      border: none;
+      padding: 14px 16px;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+    .ai-input::placeholder {
+      color: #FFFFFF;
+    }
+    .ai-match-btn {
+      background-color: #FFFFFF;
+      color: #000000;
+      border: none;
+      border-left: 1px solid #FFFFFF;
+      padding: 0 24px;
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+    }
+    .ai-match-btn:hover {
+      background-color: #000000;
+      color: #FFFFFF;
+    }
+    .ai-reason {
+      display: none;
+      border-top: 1px solid #FFFFFF;
+      padding: 10px 16px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .ai-reason.is-visible {
+      display: block;
+    }
+    .prompt-card {
+      border: 1px solid #FFFFFF;
+      padding: 36px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      margin-bottom: 18px;
+    }
+    @media (min-width: 640px) {
+      .prompt-card {
+        padding: 44px 40px;
+      }
+    }
+    .prompt-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #FFFFFF;
+      padding-bottom: 14px;
+    }
+    .prompt-badge {
+      background-color: #FFFFFF;
+      color: #000000;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 5px 10px;
+    }
+    .prompt-counter {
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      font-variant-numeric: tabular-nums;
+    }
+    .prompt-body {
+      min-height: 148px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 18px;
+    }
+    .prompt-text {
+      font-size: clamp(1.35rem, 3vw, 1.9rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+    }
+    .prompt-note {
+      font-size: 0.96rem;
+      line-height: 1.5;
+      border-left: 2px solid #FFFFFF;
+      padding-left: 14px;
+    }
+    .prompt-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .prompt-sub-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    /* History Drawer */
+    .history-panel {
+      border: 1px solid #FFFFFF;
+    }
+    .history-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      gap: 12px;
+    }
+    .history-count {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-variant-numeric: tabular-nums;
+    }
+    .history-toggle-btn {
+      background-color: #000000;
+      color: #FFFFFF;
+      border: 1px solid #FFFFFF;
+      padding: 8px 16px;
+      font-family: inherit;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+    }
+    .history-toggle-btn:hover,
+    .history-toggle-btn[aria-expanded="true"] {
+      background-color: #FFFFFF;
+      color: #000000;
+    }
+    .history-drawer {
+      display: none;
+      border-top: 1px solid #FFFFFF;
+      padding: 20px;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .history-drawer.is-open {
+      display: flex;
+    }
+    .history-drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .history-clear-btn {
+      background: transparent;
+      color: #FFFFFF;
+      border: none;
+      border-bottom: 1px solid #FFFFFF;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+    }
+    .history-confirm {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border: 1px solid #FFFFFF;
+      padding: 12px 14px;
+    }
+    .history-confirm.is-visible {
+      display: flex;
+    }
+    .history-list {
+      list-style: none;
+      max-height: 280px;
+      overflow-y: auto;
+    }
+    .history-entry {
+      border-top: 1px solid #FFFFFF;
+      padding: 14px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .history-entry-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .history-entry-text {
+      font-size: 0.92rem;
+      line-height: 1.4;
+    }
+
+    /* =====================================================================
+       5. JOIN PAGE
+       ===================================================================== */
+    .social-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid #000000;
+      border-left: 1px solid #000000;
+      margin: 40px 0 64px;
+    }
+    @media (min-width: 820px) {
+      .social-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .social-card {
+      padding: 36px 28px;
+      border-right: 1px solid #000000;
+      border-bottom: 1px solid #000000;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .social-platform {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 10px;
+    }
+    .social-handle {
+      font-size: 1.4rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .checklist-box {
+      border: 1px solid #000000;
+      padding: 36px 28px;
+    }
+    .checklist-title {
+      font-size: 1.4rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+    .checklist-items {
+      list-style: none;
+      margin-bottom: 28px;
+    }
+    .checklist-item {
+      border-top: 1px solid #000000;
+      padding: 16px 0;
+      display: flex;
+      gap: 16px;
+      align-items: baseline;
+      font-size: 1.02rem;
+    }
+    .checklist-item:last-child {
+      border-bottom: 1px solid #000000;
+    }
+    .check-num {
+      font-weight: 900;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    /* =====================================================================
+       FOOTER
+       ===================================================================== */
+    .site-footer {
+      background-color: #000000;
+      color: #FFFFFF;
+      border-top: 1px solid #FFFFFF;
+      padding: 40px 0;
+      margin-top: auto;
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    @media (min-width: 900px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+    .footer-link {
+      background: transparent;
+      border: none;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      padding: 2px 0;
+    }
+    .footer-link:hover {
+      border-bottom: 1px solid #FFFFFF;
+    }
+    .footer-meta {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================================================================
+       STICKY TOP NAVIGATION BAR
+       =================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="wordmark header-wordmark" data-nav="home" aria-label="beJESUS. home">
+        <span class="wm-be">be</span><span class="wm-jesus">JESUS</span><span class="wm-period">.</span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <button type="button" class="nav-link" data-nav="home">Home</button>
+        <button type="button" class="nav-link" data-nav="about">About</button>
+        <button type="button" class="nav-link" data-nav="founder">Founder</button>
+        <button type="button" class="nav-link" data-nav="daily">Daily</button>
+        <button type="button" class="nav-link" data-nav="join">Join</button>
+      </nav>
+
+      <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobileNav">
+        Menu
+      </button>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+      <button type="button" class="mobile-nav-link" data-nav="home">Home</button>
+      <button type="button" class="mobile-nav-link" data-nav="about">About</button>
+      <button type="button" class="mobile-nav-link" data-nav="founder">Founder</button>
+      <button type="button" class="mobile-nav-link" data-nav="daily">Daily</button>
+      <button type="button" class="mobile-nav-link" data-nav="join">Join</button>
+    </nav>
+  </header>
+
+  <!-- ===================================================================
+       MULTI-PAGE SECTIONS (100% Reliable JS Switching)
+       =================================================================== -->
+  <main>
+
+    <!-- 1. HOME PAGE -->
+    <section class="page active" data-page="home">
+      <div class="surface-black home-hero">
+        <div class="container">
+          <div class="wordmark home-wordmark" aria-label="beJESUS.">
+            <span class="wm-be">be</span><span class="wm-jesus">JESUS</span><span class="wm-period">.</span>
+          </div>
+
+          <div class="hero-quote-box">
+            <p class="hero-quote">“There is a lasting Cross, are we a lasting and visible Church?”</p>
+            <p class="hero-quote-attr">— @bejesusmvmt</p>
+          </div>
+
+          <p class="home-subline">Light in. Light out. Christ first.</p>
+
+          <div class="cta-row">
+            <button type="button" class="btn btn-white-solid" data-nav="about">Read About the Movement</button>
+            <button type="button" class="btn btn-white-outline" data-nav="daily">Daily Prompt</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- High-Contrast Quick Links Grid -->
+      <div class="surface-white">
+        <div class="container section-pad">
+          <span class="eyebrow">Quick Links</span>
+          <div class="quick-grid">
+            <button type="button" class="quick-card" data-nav="about">
+              <span class="quick-num">01 / ABOUT</span>
+              <div>
+                <h2 class="quick-title">The Cycle</h2>
+                <p class="quick-desc">Light In, Transformation, Light Out — knowing Christ, not merely Christianity.</p>
+              </div>
+              <span class="quick-arrow">Open About →</span>
+            </button>
+
+            <button type="button" class="quick-card" data-nav="founder">
+              <span class="quick-num">02 / FOUNDER</span>
+              <div>
+                <h2 class="quick-title">Elliot Askins</h2>
+                <p class="quick-desc">The conviction behind starting beJESUS. and refusing lukewarm religion.</p>
+              </div>
+              <span class="quick-arrow">Open Founder →</span>
+            </button>
+
+            <button type="button" class="quick-card" data-nav="daily">
+              <span class="quick-num">03 / DAILY PROMPT</span>
+              <div>
+                <h2 class="quick-title">Action Coach</h2>
+                <p class="quick-desc">Adaptive client-side prompt engine across 27 direct holiness prompts.</p>
+              </div>
+              <span class="quick-arrow">Open Daily →</span>
+            </button>
+
+            <button type="button" class="quick-card" data-nav="join">
+              <span class="quick-num">04 / JOIN</span>
+              <div>
+                <h2 class="quick-title">@bejesusmvmt</h2>
+                <p class="quick-desc">Connect on YouTube and Instagram, and live out the movement today.</p>
+              </div>
+              <span class="quick-arrow">Open Join →</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Short Callout Band -->
+      <div class="surface-black featured-short section-pad">
+        <div class="container">
+          <div class="short-layout">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 6px;">Featured YouTube Short &middot; Dec 28, 2026</span>
+              <h2 class="short-title">“There is a lasting Cross, are we a lasting and visible Church?”</h2>
+            </div>
+            <a class="btn btn-white-solid js-ext-short" target="_blank" rel="noopener noreferrer">
+              Watch Short ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT PAGE -->
+    <section class="page" data-page="about">
+      <div class="surface-white section-pad">
+        <div class="container">
+          <span class="eyebrow">About the Movement</span>
+          <h1 class="page-hero-title">“There is a lasting Cross, are we a lasting and visible Church?”</h1>
+        </div>
+      </div>
+
+      <div class="surface-black section-pad">
+        <div class="container manifesto-grid">
+          <div class="manifesto-lead">
+            Knowing Christ, not merely knowing Christianity.
+          </div>
+          <div class="manifesto-body">
+            <p>
+              beJESUS. is a movement for Christians who refuse to settle for knowing Christianity without knowing Christ.
+            </p>
+            <p>
+              Jesus didn’t call people to attend, participate, donate, and serve while staying the same. He called them to be transformed—all in, or not in at all. Lukewarmness can hide inside religious activity, looking like fruit while the heart stays far from God.
+            </p>
+            <p>
+              beJESUS. exists to call that out and call people up: out of “good enough,” into desperation to be changed by the light they’ve been given.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="surface-white section-pad">
+        <div class="container">
+          <span class="eyebrow">The 3-Part Cycle</span>
+          <div class="cycle-grid">
+            <article class="cycle-card">
+              <span class="cycle-num">01</span>
+              <div>
+                <h2 class="cycle-title">Light In</h2>
+                <p>Encounter Christ. Scripture, silence, and honest prayer—presence over performance.</p>
+              </div>
+            </article>
+            <article class="cycle-card">
+              <span class="cycle-num">02</span>
+              <div>
+                <h2 class="cycle-title">Transformation</h2>
+                <p>Be changed by Him; warring for holiness because true sanctification fights.</p>
+              </div>
+            </article>
+            <article class="cycle-card">
+              <span class="cycle-num">03</span>
+              <div>
+                <h2 class="cycle-title">Light Out</h2>
+                <p>Live it where people can see; witness flows from transformation, not performance.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="surface-black section-pad">
+        <div class="container">
+          <span class="eyebrow">Core Voice Principles</span>
+          <div class="principles-list">
+            <div class="principle-row">
+              <span class="principle-key">01 / Standard</span>
+              <span class="principle-val">All in or not in at all. No “good enough.”</span>
+            </div>
+            <div class="principle-row">
+              <span class="principle-key">02 / Depth</span>
+              <span class="principle-val">Knowing Christ, not merely knowing Christianity.</span>
+            </div>
+            <div class="principle-row">
+              <span class="principle-key">03 / Fight</span>
+              <span class="principle-val">War for holiness is the mark of true sanctification.</span>
+            </div>
+            <div class="principle-row">
+              <span class="principle-key">04 / Posture</span>
+              <span class="principle-val">Intimate, passionate, alive—not spectatorish.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FOUNDER PAGE -->
+    <section class="page" data-page="founder">
+      <div class="surface-white section-pad">
+        <div class="container founder-grid">
+          <div>
+            <span class="eyebrow">Founder</span>
+            <h1 class="founder-name">Elliot Askins</h1>
+            <span class="founder-role">Founder, beJESUS.</span>
+            <div style="margin-top: 20px;">
+              <a class="btn btn-black-outline js-ext-founder-ig" target="_blank" rel="noopener noreferrer">
+                @elliot_askins ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="founder-bio">
+            <p>
+              Elliot Askins founded beJESUS. out of one clear conviction: Christians were never meant to settle for lukewarm religion while their hearts remained unchanged.
+            </p>
+            <p>
+              The movement calls people out of spectating and into surrender—pure black-and-white contrast with zero gray area, zero noise, and Christ first in everything.
+            </p>
+            <p>
+              Even the wordmark carries the message: lowercase “be” beside uppercase “JESUS” and a final period. Small us, great Him. Full stop.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="surface-black founder-cta-band section-pad">
+        <div class="container">
+          <blockquote class="founder-quote">
+            “Breakthrough is a person—and beJESUS. is what His people look like when they stop spectating and start surrendering.”
+          </blockquote>
+          <div class="cta-row">
+            <button type="button" class="btn btn-white-solid" data-nav="daily">Start Daily Prompt</button>
+            <button type="button" class="btn btn-white-outline" data-nav="join">Join @bejesusmvmt</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DAILY PROMPT PAGE -->
+    <section class="page surface-black" data-page="daily">
+      <div class="container section-pad">
+        <div class="daily-wrap">
+          <div class="daily-header">
+            <span class="eyebrow">Daily Prompt</span>
+            <h1 class="daily-title">Adaptive Action &amp; Holiness Coach.</h1>
+            <p>100% local JavaScript algorithm. Zero API keys. Stored privately in your browser.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Prompt categories">
+            <button type="button" class="filter-btn active" data-category="All">All</button>
+            <button type="button" class="filter-btn" data-category="Light In">Light In</button>
+            <button type="button" class="filter-btn" data-category="Transformation">Transformation</button>
+            <button type="button" class="filter-btn" data-category="Light Out">Light Out</button>
+          </div>
+
+          <form id="aiForm" class="ai-form" autocomplete="off">
+            <div class="ai-row">
+              <input
+                id="aiInput"
+                type="text"
+                class="ai-input"
+                placeholder="Check in (e.g., lukewarm, distracted, bitter, want to serve)"
+                aria-label="Describe your current state"
+              />
+              <button type="submit" class="ai-match-btn">Match</button>
+            </div>
+            <div id="aiReason" class="ai-reason" aria-live="polite"></div>
+          </form>
+
+          <article class="prompt-card" aria-live="polite">
+            <div class="prompt-meta">
+              <span id="promptCategory" class="prompt-badge">Light In</span>
+              <span id="promptCounter" class="prompt-counter">01 / 27</span>
+            </div>
+
+            <div class="prompt-body">
+              <p id="promptText" class="prompt-text"></p>
+              <p id="promptNote" class="prompt-note"></p>
+            </div>
+
+            <div class="prompt-actions">
+              <button id="nextPromptBtn" type="button" class="btn btn-white-solid">New Prompt</button>
+              <div class="prompt-sub-actions">
+                <button id="markCompleteBtn" type="button" class="btn btn-white-outline">Mark Complete</button>
+                <button id="copyPromptBtn" type="button" class="btn btn-white-outline">Copy Prompt</button>
+              </div>
+            </div>
+          </article>
+
+          <div class="history-panel">
+            <div class="history-bar">
+              <span id="historyCount" class="history-count">0 completed.</span>
+              <button id="historyToggle" type="button" class="history-toggle-btn" aria-expanded="false" aria-controls="historyDrawer">
+                Completed History
+              </button>
+            </div>
+
+            <div id="historyDrawer" class="history-drawer">
+              <div class="history-drawer-head">
+                <span class="history-count">Completed Log</span>
+                <button id="clearHistoryBtn" type="button" class="history-clear-btn">Clear History</button>
+              </div>
+
+              <div id="historyConfirm" class="history-confirm" role="alertdialog" aria-label="Confirm clear history">
+                <span class="history-count">Clear all entries?</span>
+                <div style="display:flex; gap:8px;">
+                  <button id="confirmClearYes" type="button" class="btn btn-white-solid" style="padding:6px 12px;">Yes</button>
+                  <button id="confirmClearNo" type="button" class="btn btn-white-outline" style="padding:6px 12px;">No</button>
+                </div>
+              </div>
+
+              <ul id="historyList" class="history-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. JOIN PAGE -->
+    <section class="page surface-white" data-page="join">
+      <div class="container section-pad">
+        <span class="eyebrow">Join the Movement</span>
+        <h1 class="page-hero-title">Follow @bejesusmvmt &amp; live it out today.</h1>
+
+        <div class="social-grid">
+          <div class="social-card">
+            <div>
+              <p class="social-platform">YouTube</p>
+              <h2 class="social-handle">@bejesusmvmt</h2>
+              <p>Short, convicted calls to know Christ and live as a lasting and visible Church.</p>
+            </div>
+            <a class="btn btn-black-solid js-ext-yt" target="_blank" rel="noopener noreferrer">
+              Visit YouTube ↗
+            </a>
+          </div>
+
+          <div class="social-card">
+            <div>
+              <p class="social-platform">Featured Short &middot; Dec 28, 2026</p>
+              <h2 class="social-handle">“Lasting Cross”</h2>
+              <p>“There is a lasting Cross, are we a lasting and visible Church?”</p>
+            </div>
+            <a class="btn btn-black-solid js-ext-short" target="_blank" rel="noopener noreferrer">
+              Watch Short ↗
+            </a>
+          </div>
+
+          <div class="social-card">
+            <div>
+              <p class="social-platform">Instagram</p>
+              <h2 class="social-handle">@bejesusmvmt</h2>
+              <p>Connect with the movement online and share what Christ is doing in your walk.</p>
+            </div>
+            <a class="btn btn-black-solid js-ext-ig" target="_blank" rel="noopener noreferrer">
+              Visit Instagram ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="checklist-box">
+          <h2 class="checklist-title">3-Step Checklist to Live It Out Today</h2>
+          <ul class="checklist-items">
+            <li class="checklist-item">
+              <span class="check-num">01.</span>
+              <span><strong>Light In:</strong> Turn off the noise, open the Word, and spend 10 honest minutes with Christ before checking your feeds.</span>
+            </li>
+            <li class="checklist-item">
+              <span class="check-num">02.</span>
+              <span><strong>Transformation:</strong> Name one place where you settled for “good enough.” Repent plainly and fight for holiness today.</span>
+            </li>
+            <li class="checklist-item">
+              <span class="check-num">03.</span>
+              <span><strong>Light Out:</strong> Serve, speak truth, or encourage one person without chasing credit or attention.</span>
+            </li>
+          </ul>
+          <button type="button" class="btn btn-black-solid" data-nav="daily">Open Daily Prompt →</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================
+       FOOTER
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <button type="button" class="wordmark" data-nav="home" style="font-size:1.35rem;" aria-label="beJESUS. home">
+        <span class="wm-be">be</span><span class="wm-jesus">JESUS</span><span class="wm-period">.</span>
+      </button>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <button type="button" class="footer-link" data-nav="home">Home</button>
+        <button type="button" class="footer-link" data-nav="about">About</button>
+        <button type="button" class="footer-link" data-nav="founder">Founder</button>
+        <button type="button" class="footer-link" data-nav="daily">Daily</button>
+        <button type="button" class="footer-link" data-nav="join">Join</button>
+        <a class="footer-link js-ext-yt" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        <a class="footer-link js-ext-ig" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      </nav>
+
+      <div class="footer-meta">
+        Light in. Light out. Christ first.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* -----------------------------------------------------------------
+         1. DYNAMIC EXTERNAL SOCIAL LINKS (YouTube, Featured Short, IG)
+         ----------------------------------------------------------------- */
+      const YT_DOMAIN = 'https://www.youtube.com';
+      const IG_DOMAIN = 'https://www.instagram.com';
+
+      const EXT_URLS = {
+        youtube: YT_DOMAIN + '/@bejesusmvmt',
+        short: YT_DOMAIN + '/shorts/tjoiTghWbfs',
+        instagram: IG_DOMAIN + '/bejesusmvmt',
+        founderIg: IG_DOMAIN + '/elliot_askins'
+      };
+
+      document.querySelectorAll('.js-ext-yt').forEach(el => el.setAttribute('href', EXT_URLS.youtube));
+      document.querySelectorAll('.js-ext-short').forEach(el => el.setAttribute('href', EXT_URLS.short));
+      document.querySelectorAll('.js-ext-ig').forEach(el => el.setAttribute('href', EXT_URLS.instagram));
+      document.querySelectorAll('.js-ext-founder-ig').forEach(el => el.setAttribute('href', EXT_URLS.founderIg));
+
+      /* -----------------------------------------------------------------
+         2. GUARANTEED IFRAME-SAFE PAGE NAVIGATION
+         ----------------------------------------------------------------- */
+      const VALID_PAGES = ['home', 'about', 'founder', 'daily', 'join'];
+      const pages = document.querySelectorAll('.page');
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileNav = document.getElementById('mobileNav');
+
+      function navigateTo(pageName, updateHash = true) {
+        const target = VALID_PAGES.includes(pageName) ? pageName : 'home';
+
+        pages.forEach(p => {
+          p.classList.toggle('active', p.dataset.page === target);
+        });
+
+        document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.nav === target);
+        });
+
+        mobileNav.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.textContent = 'Menu';
+
+        window.scrollTo(0, 0);
+
+        if (updateHash) {
+          try {
+            if (window.history && window.history.replaceState) {
+              window.history.replaceState(null, '', '#' + target);
+            } else {
+              window.location.hash = target;
+            }
+          } catch (err) {
+            // Ignore sandboxed iframe history restrictions
+          }
+        }
+      }
+
+      document.addEventListener('click', function (e) {
+        const trigger = e.target.closest('[data-nav]');
+        if (!trigger) return;
+        e.preventDefault();
+        navigateTo(trigger.getAttribute('data-nav'), true);
+      });
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = mobileNav.classList.toggle('is-open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.textContent = isOpen ? 'Close' : 'Menu';
+      });
+
+      function syncFromHash() {
+        const hash = (window.location.hash || '').replace('#', '').toLowerCase();
+        navigateTo(VALID_PAGES.includes(hash) ? hash : 'home', false);
+      }
+      window.addEventListener('hashchange', syncFromHash);
+
+      /* -----------------------------------------------------------------
+         3. ADAPTIVE DAILY PROMPT GENERATOR (27 Prompts + Weighted Scorer)
+         ----------------------------------------------------------------- */
+      const PROMPTS = [
+        // LIGHT IN (9)
+        { id: 'li-1', category: 'Light In', text: 'Close every other tab and read one Gospel chapter slowly. Stop at the first verse that convicts you and stay there for five minutes.', note: 'Knowing about Christ is not the same as letting Him speak to you.' },
+        { id: 'li-2', category: 'Light In', text: 'Pray out loud for two minutes with no polished words. Tell Christ the actual truth about where your heart is today.', note: 'He does not want your performance. He wants your honesty.' },
+        { id: 'li-3', category: 'Light In', text: 'Put your phone in another room for 15 minutes of silence. Don’t ask for anything—just be still before Him.', note: 'Intimacy requires turning down the noise long enough to listen.' },
+        { id: 'li-4', category: 'Light In', text: 'Open the Psalms and pray one entire chapter back to God as your own words, slowly and deliberately.', note: 'Let Scripture teach your heart how to be raw and faithful at once.' },
+        { id: 'li-5', category: 'Light In', text: 'Before checking a single notification tomorrow morning, give Christ the first ten minutes of your wakefulness.', note: 'Whatever gets your first attention usually gets your loyalty.' },
+        { id: 'li-6', category: 'Light In', text: 'Take a 10-minute walk without headphones and talk to Jesus plainly about what you’re carrying right now.', note: 'Surrender starts when you stop pretending you can carry it alone.' },
+        { id: 'li-7', category: 'Light In', text: 'Write down one line of Scripture you’ve skimmed past a hundred times. Read it five times until it actually lands.', note: 'Familiarity can numb conviction. Slow down and look again.' },
+        { id: 'li-8', category: 'Light In', text: 'Pause right now and thank Christ for three specific moments from this week—not general blessings, real moments.', note: 'Gratitude pulls your eyes off yourself and back onto Him.' },
+        { id: 'li-9', category: 'Light In', text: 'Read 15 verses of the Sermon on the Mount (Matthew 5–7) and ask, “Am I actually living this?”', note: 'Breakthrough is a Person. Let His words measure your life.' },
+
+        // TRANSFORMATION (9)
+        { id: 'tr-1', category: 'Transformation', text: 'Name one place where you’ve settled for “good enough” this week. Bring it into the light right now and ask for real repentance.', note: 'Lukewarmness hides inside comfort. Call it what it is.' },
+        { id: 'tr-2', category: 'Transformation', text: 'Drop one habit, scroll, or comment that quietly feeds pride or bitterness today. Holiness fights—don’t negotiate with it.', note: 'True sanctification costs something. Cut off what weakens your walk.' },
+        { id: 'tr-3', category: 'Transformation', text: 'Notice the gap between how you appear to others and who you are when no one’s watching. Surrender that gap honestly today.', note: 'Integrity is refusing to split your life into public and private versions.' },
+        { id: 'tr-4', category: 'Transformation', text: 'Confess one specific sin or compromise plainly—no excuses, no blaming circumstances—and receive Christ’s forgiveness.', note: 'What stays hidden keeps its grip. Bring it into the light.' },
+        { id: 'tr-5', category: 'Transformation', text: 'Fast from one comfort today—a snack, social media, or entertainment—and use that time to pray for a changed heart.', note: 'Telling your flesh “no” trains your spirit to say “yes” to Christ.' },
+        { id: 'tr-6', category: 'Transformation', text: 'Catch the first sharp, defensive, or sarcastic thought toward someone today. Kill it before it leaves your mouth.', note: 'Transformation shows up in the split second before you react.' },
+        { id: 'tr-7', category: 'Transformation', text: 'Ask God: “Show me where I’ve been living like a spectator instead of a servant.” Then wait for the answer.', note: 'He did not call you to attend and observe. He called you to follow.' },
+        { id: 'tr-8', category: 'Transformation', text: 'Release one grudge you’ve been rehearsing in your head. Pray for the person’s genuine good instead of winning the argument.', note: 'Unforgiveness poisons your soul while pretending to protect it.' },
+        { id: 'tr-9', category: 'Transformation', text: 'Identify the one voice or feed that shapes your emotions more than Scripture does. Step away from it for 48 hours.', note: 'You become what you behold. Guard what enters your mind.' },
+
+        // LIGHT OUT (9)
+        { id: 'lo-1', category: 'Light Out', text: 'Reach out to someone you’ve been meaning to check on—genuinely, with zero agenda. No need to post about it.', note: 'Witness flows from transformation, never from performance.' },
+        { id: 'lo-2', category: 'Light Out', text: 'In a conversation or comment thread today, refuse to match impatience or cynicism. Speak truth cleanly and move on.', note: 'Light doesn’t need to shout to expose darkness. Just stay clear.' },
+        { id: 'lo-3', category: 'Light Out', text: 'Do one practical, unseen thing for someone in your house, school, or group without bringing it up afterward.', note: 'If you need credit for it, you were serving yourself.' },
+        { id: 'lo-4', category: 'Light Out', text: 'Listen to someone today with your phone out of sight and zero urge to turn the conversation back to yourself.', note: 'Undivided presence is how Christ looks at people.' },
+        { id: 'lo-5', category: 'Light Out', text: 'Encourage someone plainly who is overlooked or discouraged. Tell them one real thing you see in them and pray for them.', note: 'Be an instrument of Christ’s mercy where nobody expects it.' },
+        { id: 'lo-6', category: 'Light Out', text: 'Own a mistake cleanly today—apologize directly without adding “but” or defending your intent.', note: 'Humility is loud witness in a world built on self-protection.' },
+        { id: 'lo-7', category: 'Light Out', text: 'Share something honest about what Christ has actually been teaching you lately with one trusted friend—not a slogan.', note: 'People don’t need another religious script. They need living proof.' },
+        { id: 'lo-8', category: 'Light Out', text: 'Be generous today with something that slightly inconveniences you—your time, your patience, your seat, or your resources.', note: 'Costless love rarely looks like Jesus.' },
+        { id: 'lo-9', category: 'Light Out', text: 'Include the person sitting on the edge of the room, the group chat, or the conversation. Move toward them first.', note: 'Christ didn’t wait for us to cross the room. He came to us.' }
+      ];
+
+      const INTENT_KEYWORDS = {
+        'Light In': ['tired', 'empty', 'dry', 'quiet', 'noise', 'phone', 'scroll', 'distracted', 'lost', 'distant', 'pray', 'word', 'scripture', 'read', 'alone', 'stress', 'anxious', 'overwhelmed'],
+        'Transformation': ['lukewarm', 'sin', 'habit', 'pride', 'bitter', 'angry', 'grudge', 'compromise', 'fake', 'hidden', 'stuck', 'weak', 'tempted', 'fast', 'repent', 'change', 'honest', 'sorry'],
+        'Light Out': ['serve', 'love', 'friend', 'people', 'share', 'give', 'help', 'kind', 'encourage', 'talk', 'witness', 'out', 'lonely', 'others', 'family', 'school', 'work']
+      };
+
+      const STORAGE_KEY = 'bejesus_daily_history_v2';
+      let activeCategory = 'All';
+      let currentPrompt = null;
+      let seenIds = [];
+      let history = loadHistory();
+
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const aiForm = document.getElementById('aiForm');
+      const aiInput = document.getElementById('aiInput');
+      const aiReason = document.getElementById('aiReason');
+      const promptCategory = document.getElementById('promptCategory');
+      const promptCounter = document.getElementById('promptCounter');
+      const promptText = document.getElementById('promptText');
+      const promptNote = document.getElementById('promptNote');
+      const nextPromptBtn = document.getElementById('nextPromptBtn');
+      const markCompleteBtn = document.getElementById('markCompleteBtn');
+      const copyPromptBtn = document.getElementById('copyPromptBtn');
+      const historyCount = document.getElementById('historyCount');
+      const historyToggle = document.getElementById('historyToggle');
+      const historyDrawer = document.getElementById('historyDrawer');
+      const historyList = document.getElementById('historyList');
+      const clearHistoryBtn = document.getElementById('clearHistoryBtn');
+      const historyConfirm = document.getElementById('historyConfirm');
+      const confirmClearYes = document.getElementById('confirmClearYes');
+      const confirmClearNo = document.getElementById('confirmClearNo');
+
+      function loadHistory() {
+        try {
+          const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+          return Array.isArray(parsed) ? parsed : [];
+        } catch (err) {
+          return [];
+        }
+      }
+
+      function saveHistory() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(history));
+        } catch (err) {}
+      }
+
+      function tokenize(str) {
+        return str.toLowerCase().replace(/[^a-z0-9\s]/g, '').split(/\s+/).filter(Boolean);
+      }
+
+      function getTimeCategory() {
+        const hour = new Date().getHours();
+        if (hour < 11) return 'Light In';
+        if (hour < 17) return 'Transformation';
+        return 'Light Out';
+      }
+
+      function getCounts() {
+        const c = { 'Light In': 0, 'Transformation': 0, 'Light Out': 0 };
+        history.forEach(item => {
+          if (c[item.category] !== undefined) c[item.category]++;
+        });
+        return c;
+      }
+
+      function getPool() {
+        return activeCategory === 'All'
+          ? PROMPTS
+          : PROMPTS.filter(p => p.category === activeCategory);
+      }
+
+      function pickPrompt(query) {
+        const pool = getPool();
+        const tokens = tokenize(query || '');
+        const counts = getCounts();
+        const minCount = Math.min(counts['Light In'], counts['Transformation'], counts['Light Out']);
+        const timeCat = getTimeCategory();
+
+        let best = pool[0];
+        let bestScore = -Infinity;
+        let bestReason = 'Fresh selection';
+
+        pool.forEach(p => {
+          let score = Math.random() * 0.6;
+          let reason = '';
+
+          if (tokens.length > 0) {
+            const words = tokenize(p.text + ' ' + p.note);
+            const kw = INTENT_KEYWORDS[p.category] || [];
+            let hits = 0;
+            tokens.forEach(t => {
+              if (words.some(w => w.includes(t) || t.includes(w))) {
+                score += 4;
+                hits++;
+              } else if (kw.some(k => k.includes(t) || t.includes(k))) {
+                score += 2.5;
+                hits++;
+              }
+            });
+            if (hits > 0) reason = 'Matched "' + tokens[0] + '"';
+          }
+
+          if (activeCategory === 'All' && counts[p.category] === minCount) {
+            score += 2;
+            if (!reason) reason = 'Balancing ' + p.category + ' in your history';
+          }
+
+          if (p.category === timeCat) {
+            score += 1.2;
+            if (!reason) reason = 'Time-of-day rhythm (' + p.category + ')';
+          }
+
+          if (seenIds.includes(p.id)) score -= 5;
+          if (currentPrompt && p.id === currentPrompt.id) score -= 10;
+
+          if (score > bestScore) {
+            bestScore = score;
+            best = p;
+            bestReason = reason || ('Selected from ' + p.category);
+          }
+        });
+
+        seenIds.push(best.id);
+        if (seenIds.length > Math.min(8, pool.length - 1)) seenIds.shift();
+
+        return { prompt: best, reason: bestReason };
+      }
+
+      function renderPrompt(result) {
+        currentPrompt = result.prompt;
+        const pool = getPool();
+        const idx = pool.findIndex(p => p.id === currentPrompt.id) + 1;
+        const pad = n => String(n).padStart(2, '0');
+
+        promptCategory.textContent = currentPrompt.category;
+        promptCounter.textContent = pad(idx) + ' / ' + pad(pool.length);
+        promptText.textContent = currentPrompt.text;
+        promptNote.textContent = currentPrompt.note;
+
+        aiReason.textContent = 'Algorithm: ' + result.reason;
+        aiReason.classList.add('is-visible');
+
+        markCompleteBtn.textContent = 'Mark Complete';
+        markCompleteBtn.classList.remove('btn-white-solid');
+        markCompleteBtn.classList.add('btn-white-outline');
+      }
+
+      function renderHistory() {
+        historyCount.textContent = history.length + ' completed.';
+        historyList.innerHTML = '';
+
+        if (history.length === 0) {
+          const empty = document.createElement('li');
+          empty.style.padding = '8px 0';
+          empty.textContent = 'Nothing logged yet.';
+          historyList.appendChild(empty);
+          clearHistoryBtn.style.display = 'none';
+          historyConfirm.classList.remove('is-visible');
+          return;
+        }
+
+        clearHistoryBtn.style.display = 'inline-block';
+        history.forEach(item => {
+          const li = document.createElement('li');
+          li.className = 'history-entry';
+
+          const meta = document.createElement('div');
+          meta.className = 'history-entry-meta';
+          const cat = document.createElement('span');
+          cat.textContent = item.category;
+          const date = document.createElement('span');
+          date.textContent = item.date;
+          meta.appendChild(cat);
+          meta.appendChild(date);
+
+          const text = document.createElement('p');
+          text.className = 'history-entry-text';
+          text.textContent = item.text;
+
+          li.appendChild(meta);
+          li.appendChild(text);
+          historyList.appendChild(li);
+        });
+      }
+
+      function copyToClipboard(text) {
+        return new Promise(resolve => {
+          try {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            resolve();
+          } catch (err) {
+            resolve();
+          }
+        });
+      }
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.category;
+          filterBtns.forEach(b => b.classList.toggle('active', b === btn));
+          renderPrompt(pickPrompt(aiInput.value.trim()));
+        });
+      });
+
+      aiForm.addEventListener('submit', e => {
+        e.preventDefault();
+        renderPrompt(pickPrompt(aiInput.value.trim()));
+      });
+
+      nextPromptBtn.addEventListener('click', () => {
+        renderPrompt(pickPrompt(aiInput.value.trim()));
+      });
+
+      markCompleteBtn.addEventListener('click', () => {
+        if (!currentPrompt || markCompleteBtn.textContent === 'Completed.') return;
+        const date = new Date().toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+        history.unshift({ id: currentPrompt.id, category: currentPrompt.category, text: currentPrompt.text, date: date });
+        saveHistory();
+        renderHistory();
+        markCompleteBtn.textContent = 'Completed.';
+        markCompleteBtn.classList.remove('btn-white-outline');
+        markCompleteBtn.classList.add('btn-white-solid');
+      });
+
+      copyPromptBtn.addEventListener('click', () => {
+        if (!currentPrompt) return;
+        copyToClipboard('beJESUS. — ' + currentPrompt.category + '\n' + currentPrompt.text).then(() => {
+          copyPromptBtn.textContent = 'Copied.';
+          setTimeout(() => { copyPromptBtn.textContent = 'Copy Prompt'; }, 1500);
+        });
+      });
+
+      historyToggle.addEventListener('click', () => {
+        const isOpen = historyDrawer.classList.toggle('is-open');
+        historyToggle.setAttribute('aria-expanded', String(isOpen));
+        historyToggle.textContent = isOpen ? 'Close History' : 'Completed History';
+        if (!isOpen) historyConfirm.classList.remove('is-visible');
+      });
+
+      clearHistoryBtn.addEventListener('click', () => {
+        historyConfirm.classList.add('is-visible');
+      });
+      confirmClearNo.addEventListener('click', () => {
+        historyConfirm.classList.remove('is-visible');
+      });
+      confirmClearYes.addEventListener('click', () => {
+        history = [];
+        saveHistory();
+        renderHistory();
+        historyConfirm.classList.remove('is-visible');
+      });
+
+      syncFromHash();
+      renderHistory();
+      renderPrompt(pickPrompt(''));
+    })();
+  </script>
+</body>
+</html>
